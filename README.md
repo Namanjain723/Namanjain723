@@ -1,13 +1,13 @@
 <div align="center">
 
-![Naman Jain - AI Products & Automation](assets/banner.png)
+![Naman Jain - AI Engineer](assets/banner.png)
 
-### Data & AI Analyst · Founder of **PixlForge Studio** · Rewari, India 🇮🇳
-**I build production-grade AI agents, LLM automation and BI systems for real businesses - 10+ shipped, deployed and earning revenue.**
+### AI Engineer · Delhi NCR, India 🇮🇳
+**I build production AI agents, RAG pipelines and full-stack business systems - including a live operations platform used daily by 110 employees.**
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-pixlforgestudio.in-7C6CFF?style=for-the-badge)](https://pixlforgestudio.in/)
+[![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-pixlforgestudio.in%2Fportfolio-7C6CFF?style=for-the-badge)](https://pixlforgestudio.in/portfolio)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Naman_Jain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/naman-jain-a41893266)
-[![Email](https://img.shields.io/badge/Email-info@pixlforgestudio.in-2DD4BF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@pixlforgestudio.in)
+[![Email](https://img.shields.io/badge/Email-namanjain.ip1@gmail.com-2DD4BF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:namanjain.ip1@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-@namanjan723-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/namanjan723)
 
 </div>
@@ -16,13 +16,11 @@
 
 ## 👨‍💻 About me
 
-- 🤖 **Founder of PixlForge Studio** - building AI products that replace spreadsheets, reduce manual work, and create recurring revenue for real businesses.
-- 🏢 **Data & AI Analyst @ Gupta Creations Pvt. Ltd.** - built the Business Command Center running a 185-employee, 7-location retail chain, plus the AI voice agent that handles live customer calls.
-- 📊 **Data Analyst Intern @ Nishtya Infotech** - EDA, KPI reporting and SQL analysis on real business data.
-- 🧠 **Claude API, agent architecture and RAG** - tool-use routing, multi-agent pipelines and voice AI orchestration running in production, not demos.
-- 🎓 **B.Tech CS + Data Science** @ The NorthCap University, Gurugram (2022-2026).
-- 📈 **Growing into Data Science** - I pair real domain knowledge (retail ops, finance, product analytics) with ML, deep learning and AI engineering. Every product I ship creates more real data to learn from.
-- 🚀 **Currently building:** a portfolio of AI agents, each aimed at a different B2B niche and each earning recurring revenue on its own.
+- 🏢 **AI & Automation Engineer @ Gupta Creations Pvt. Ltd.** - built single-handedly and now run a full-stack operations platform for a 180+ staff retailer (2 stores, 1 warehouse), used daily by 110 employees.
+- 🧠 **Production AI agents, RAG and voice AI** - Claude, OpenAI and Gemini APIs, LangGraph, MCP, tool calling and multi-agent pipelines. I benchmark RAG systems on retrieval quality, faithfulness, latency and cost.
+- 🧩 **AI Consultant @ PixlForge Studio** (Jan - Apr 2026) - delivered 8 production AI systems for healthcare, retail and SaaS clients, and launched 3 AI products that are commercially deployed.
+- 📊 **Data Analyst Intern @ Nishtya Infotech** (Jun - Aug 2025) - SQL, Python, Power BI, EDA and statistics on real business data.
+- 🎓 **B.Tech in Computer Science (Data Science)** @ The NorthCap University, Gurugram (Sept 2022 - Mar 2026).
 
 ---
 
@@ -30,28 +28,30 @@
 
 <div align="center">
 
-| 🤖 | 👥 | 🏬 | 📄 |
+| 👥 | 🗂 | 🤖 | 📄 |
 |:--:|:--:|:--:|:--:|
-| **10** | **185** | **7** | **1** |
-| AI products shipped | employees running on a system I built | store locations live in production | research paper published on Zenodo |
+| **110** | **11** | **10** | **1** |
+| employees use my operations platform daily | SOP workflows digitised, with deadlines, owners and approvals | AI products built - see below | research paper published on Zenodo |
 
 </div>
 
-## 🏆 Flagship Products
+## 🏆 Flagship work
 
-### 🎛 Business Command Center
-> Real-time ops dashboard for a 185-employee, 7-location retail company - built, delivered, live in production.
+### 🎛 Operations Platform - Gupta Creations (live)
+> Full-stack operations platform for a 180+ staff retailer (2 stores, 1 warehouse) - built single-handedly, used daily by 110 employees. Live: [ops.guptacreations.net](https://ops.guptacreations.net)
 
-One screen replaces HR tracker, task manager, performance tool, store-monitoring app and 8 linked FMS systems. MIS auto-grades every employee A+→F weekly/monthly/yearly. Live alteration pipeline. Task delegation with on-time/late scoring. Voice assistant. Runs on Google Apps Script + Sheets - no servers, no monthly SaaS fees. Owned outright.
+- **11 SOP workflows** digitised with deadlines, owners and approvals; **6-level role-based access** built from the company's Delegation of Authority rules; a personal task inbox with live deadlines, overdue alerts and phone push notifications (PWA, Web Push).
+- **WhatsApp Business API** for automatic alteration-ready messages with delivery tracking, and a **pandas payroll engine** for 140 employees - 22,392 figures verified with 0 differences after migration.
+- **Performance:** server CPU from ~100% to 3-5% and task generation for 116 staff from 950 s to 6.7 s with caching; moved to a Linux VPS behind Cloudflare Tunnel, ending 2-8 hours of daily downtime.
+- **Reliability:** push-to-deploy with automatic rollback (recovers in 124 s), 3,000+ automated checks and 110 Playwright audits that caught an XSS hole and month-end bugs before release.
 
-**Built for:** Gupta Creations Pvt. Ltd.
-**Stack:** Google Apps Script · Google Sheets · Chart.js · Web Speech API
-🔗 **[View repo →](https://github.com/Namanjain723/pixlforge-command-center)**
+**Stack:** Python (Starlette, uvicorn) · vanilla JavaScript + SVG charts · PWA + Web Push · WhatsApp Business API · pandas · Linux + systemd · Cloudflare Tunnel · Playwright
+📖 **[Case study with screenshots →](https://pixlforgestudio.in/portfolio)** · its first version, the Apps Script **Business Command Center**, is a showcase repo: **[pixlforge-command-center →](https://github.com/Namanjain723/pixlforge-command-center)**
 
 <table>
 <tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/Namanjain723/pixlforge-command-center/main/assets/screenshot_01_landing_dark.png" alt="Command Center Dark"></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/Namanjain723/pixlforge-command-center/main/assets/screenshot_03_mis_scoring.png" alt="MIS Scoring"></td>
+<td width="50%"><img src="https://pixlforgestudio.in/assets/portfolio/gc/gc-overview-800.webp" alt="Operations platform - overview screen"></td>
+<td width="50%"><img src="https://pixlforgestudio.in/assets/portfolio/gc/gc-po-board-800.webp" alt="Operations platform - purchase order board"></td>
 </tr>
 </table>
 
@@ -77,7 +77,7 @@ One screen replaces HR tracker, task manager, performance tool, store-monitoring
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/Namanjain723/pixlforge-command-center"><img src="https://raw.githubusercontent.com/Namanjain723/pixlforge-command-center/main/assets/thumbnail_main.png" alt="Business Command Center"/></a>
+  <a href="https://github.com/Namanjain723/pixlforge-command-center"><img src="https://raw.githubusercontent.com/Namanjain723/pixlforge-command-center/main/assets/screenshot_03_mis_scoring.png" alt="Business Command Center"/></a>
   <br><b>🎛 Business Command Center</b>
   <br><sub>Real-time ops dashboard for multi-location retail - MIS scoring, live alteration pipeline, task delegation, voice assistant. <em>Apps Script · Sheets · JS</em></sub>
   <br>🔗 <a href="https://github.com/Namanjain723/pixlforge-command-center"><b>View repo →</b></a>
@@ -151,7 +151,7 @@ One screen replaces HR tracker, task manager, performance tool, store-monitoring
 
 ## 📊 Data Science & Analytics
 
-My long-term direction is **Data Science** - I work where domain knowledge (retail ops, finance, marketing), applied ML and production AI systems meet. Every product I ship produces real business data; the models I'm learning now will process it.
+My AI work stands on a data foundation: a B.Tech in Computer Science (Data Science), SQL, statistics, EDA, machine learning and Power BI - the same skills I used as a Data Analyst Intern at Nishtya Infotech.
 
 **Published research:**
 
@@ -199,7 +199,7 @@ My long-term direction is **Data Science** - I work where domain knowledge (reta
 </td>
 <td width="50%" valign="top">
   <b>📐 What's next</b>
-  <br><sub>Currently deepening: time-series forecasting at production scale, NLP for unstructured business data, and ML pipelines that feed back into the AI products I'm shipping. These repos will appear here as they're built.</sub>
+  <br><sub>Currently deepening: RAG evaluation (RAGAS, LLM evals, Langfuse), hybrid search with cross-encoder reranking, GraphRAG (LightRAG) and LangGraph multi-agent systems. These repos will appear here as they're published.</sub>
 </td>
 </tr>
 </table>
@@ -208,35 +208,46 @@ My long-term direction is **Data Science** - I work where domain knowledge (reta
 
 ## 🧰 Tech stack
 
-**Languages & Querying**
+**GenAI & Agents** - Claude API · OpenAI API · Gemini API · LangGraph · LangChain · MCP (Model Context Protocol) · Tool Calling · Multi-Agent Systems · Prompt Engineering · n8n · Voice AI (Twilio, Deepgram, Azure Neural TTS)
+
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+**RAG & Evaluation** - RAG · Hybrid Search (BM25 + Vector) · Cross-Encoder Reranking · GraphRAG (LightRAG) · Embeddings · Vector Databases (Qdrant, pgvector, FAISS) · RAGAS · LLM Evals · Langfuse
+
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
+![RAGAS](https://img.shields.io/badge/RAGAS-6B46C1?style=flat-square)
+![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square)
+
+**Programming & Data** - Python · SQL (CTEs, Joins, Window Functions) · Pandas · NumPy · scikit-learn · Machine Learning · Statistics · EDA · Power BI (DAX, Power Query) · Excel
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-**AI & Automation**
-![Anthropic Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-
-**Data Science & ML**
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square&logo=python&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
 
-**Visualization & BI**
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
+**Backend & DevOps** - FastAPI · REST APIs · PWA · Docker · Git · Playwright · AWS · SQL Server · PostgreSQL · MySQL
 
----
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Also in my repos** - JavaScript · TypeScript · PHP · Next.js · Streamlit · Plotly · TensorFlow · Matplotlib · Seaborn · SciPy · Google Apps Script
 
 ---
 
@@ -258,18 +269,21 @@ My long-term direction is **Data Science** - I work where domain knowledge (reta
 
 ## 💼 Experience
 
-**Data & AI Analyst** - *Gupta Creations Pvt. Ltd., Delhi* · Apr 2026 - Present
-- Built a real-time Command Center consolidating 8 management systems for a 185-employee, 7-location retail chain; automated performance scoring and task delegation, removing manual tracking entirely.
-- Built a custom AI voice agent for live customer calls - reads Google Sheets in real time to resolve alteration, discount and service queries autonomously at CRM level, not IVR.
-- Designed the ETL pipelines and LLM workflows behind both, cutting SaaS spend by ₹10,000/month.
+**AI & Automation Engineer** - *Gupta Creations Pvt. Ltd., Delhi* · Apr 2026 - Present · Live: [ops.guptacreations.net](https://ops.guptacreations.net)
+- Built single-handedly and now run a full-stack operations platform for a 180+ staff retailer (2 stores, 1 warehouse) used daily by 110 employees, digitising 11 SOP workflows with deadlines, owners and approvals.
+- Designed 6-level role-based access from the company's Delegation of Authority rules, and a personal task inbox with live deadlines, overdue alerts and phone push notifications (PWA, Web Push).
+- Integrated the WhatsApp Business API for automatic alteration-ready messages with delivery tracking, and a pandas payroll engine for 140 employees, verifying 22,392 figures with 0 differences after migration.
+- Cut server CPU from ~100% to 3-5% and task generation for 116 staff from 950 s to 6.7 s with caching; moved the system to a Linux VPS behind Cloudflare Tunnel, ending 2-8 hours of daily downtime.
+- Set up push-to-deploy with automatic rollback (recovers in 124 s) and 3,000+ automated checks plus 110 Playwright audits that caught an XSS hole and month-end bugs before release.
+- Built an AI voice agent that answers live customer calls from real-time Google Sheets data, saving ₹10,000/month in SaaS tools.
 
-**AI & Data Consultant** - *PixlForge Studio, Rewari* · Jan 2026 - Apr 2026
-- MSME registered (Udyam, Govt. of India). Delivered 10+ production BI dashboards and AI automation systems for SMB clients across healthcare, retail and SaaS, each closed with measurable cost savings.
-- Launched Frontdesk AI (voice receptionist, live in 5+ Kamla Nagar, Delhi salons at ₹3,999/month), Sentinel (5-agent autonomous lead pipeline) and IntelliSheets (agentic data studio) - all commercially deployed with recurring revenue.
+**AI Consultant** - *PixlForge Studio, Rewari* · Jan 2026 - Apr 2026 · MSME Registered (Udyam, Govt. of India)
+- Delivered 8 production AI systems for healthcare, retail and SaaS clients: LLM apps, agent workflows and BI dashboards.
+- Launched 3 AI products, all commercially deployed with recurring revenue: Frontdesk AI (voice receptionist, live in 5+ Kamla Nagar salons at ₹3,999/month), Sentinel (5-agent B2B lead pipeline) and IntelliSheets (agentic data studio).
 
-**Data Analyst Intern** - *Nishtya Infotech Pvt. Ltd., Gurugram* · Jun 2025 - Mar 2026
-- Cleaned and analyzed 10,000+ records with SQL, Python (Pandas, NumPy) and advanced Excel; applied EDA and hypothesis testing to surface KPI anomalies that informed weekly business decisions.
-- Built Power BI dashboards with DAX and Power Query for cross-functional reporting, reducing ad hoc analytics requests organization-wide.
+**Data Analyst Intern** - *Nishtya Infotech Pvt. Ltd., Gurugram* · Jun 2025 - Aug 2025
+- Cleaned and analyzed 10,000+ records using SQL, Python (Pandas, NumPy) and advanced Excel; designed Power BI dashboards (DAX, Power Query) that cut ad hoc reporting requests across the organization.
+- Applied EDA, hypothesis testing and statistics to find KPI anomalies; wrote SQL (CTEs, joins, window functions) for recurring reports.
 
 ## 🎓 Education
 
@@ -278,24 +292,23 @@ My long-term direction is **Data Science** - I work where domain knowledge (reta
 
 ## 📜 Certifications
 
-- **Jobaaj Learning** - Data & Business Analytics Specialization, Nano Degree (2026)
 - **Physics Wallah** - Data Science with Generative AI (2025)
-- **Microsoft** - Azure Internship & Training (2025)
+- **Jobaaj Learning** - Data & Business Analytics Specialization, Nano Degree (2026)
+- **Microsoft** - Azure Training (2025)
 - **Microsoft & NASBA** - Learning Data Analytics, Part 2
 
 ---
 
 <div align="center">
 
-### 📫 Want a demo or want to work together?
+### 📫 Get in touch
 
-**I'm open to:** Data & AI analyst roles · AI automation builds · Data analysis projects · Freelance engagements · Full-time roles (2026+)
+**I'm open to:** full-time AI Engineer roles - GenAI / LLM applications, AI agents, RAG and AI automation
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-pixlforgestudio.in-7C6CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pixlforgestudio.in/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pixlforgestudio.in%2Fportfolio-7C6CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pixlforgestudio.in/portfolio)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-naman--jain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/naman-jain-a41893266)
-[![Email](https://img.shields.io/badge/Email-info@pixlforgestudio.in-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@pixlforgestudio.in)
-[![Direct](https://img.shields.io/badge/Direct-namancric18@gmail.com-6B7280?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:namancric18@gmail.com)
+[![Email](https://img.shields.io/badge/Email-namanjain.ip1@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:namanjain.ip1@gmail.com)
 
-*Building AI + Data Science at the same time - because the best models run on real business data.* ⚡ **Naman Jain** · PixlForge Studio
+⚡ **Naman Jain** · AI Engineer · Delhi NCR, India
 
 </div>
