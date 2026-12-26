@@ -46,6 +46,7 @@
 - **Reliability:** push-to-deploy with automatic rollback (recovers in 124 s), 3,000+ automated checks and 110 Playwright audits that caught an XSS hole and month-end bugs before release.
 
 **Stack:** Python (Starlette, uvicorn) · vanilla JavaScript + SVG charts · PWA + Web Push · WhatsApp Business API · pandas · Linux + systemd · Cloudflare Tunnel · Playwright
+
 📖 **[Case study with screenshots →](https://pixlforgestudio.in/portfolio)** · its first version, the Apps Script **Business Command Center**, is a showcase repo: **[pixlforge-command-center →](https://github.com/Namanjain723/pixlforge-command-center)**
 
 <table>
@@ -77,7 +78,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/Namanjain723/pixlforge-command-center"><img src="https://raw.githubusercontent.com/Namanjain723/pixlforge-command-center/main/assets/screenshot_03_mis_scoring.png" alt="Business Command Center"/></a>
+  <a href="https://github.com/Namanjain723/pixlforge-command-center"><img src="https://pixlforgestudio.in/assets/cc/thumbnail_main-v2.png" alt="Business Command Center"/></a>
   <br><b>🎛 Business Command Center</b>
   <br><sub>Real-time ops dashboard for multi-location retail - MIS scoring, live alteration pipeline, task delegation, voice assistant. <em>Apps Script · Sheets · JS</em></sub>
   <br>🔗 <a href="https://github.com/Namanjain723/pixlforge-command-center"><b>View repo →</b></a>
@@ -254,8 +255,6 @@ My AI work stands on a data foundation: a B.Tech in Computer Science (Data Scien
 ## 📊 GitHub activity
 
 <div align="center">
-
-<img height="180" alt="Naman Jain's GitHub profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Namanjain723&theme=tokyonight" />
 
 <img height="165" alt="Repositories per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Namanjain723&theme=tokyonight" />
 <img height="165" alt="Most used language by commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Namanjain723&theme=tokyonight" />
